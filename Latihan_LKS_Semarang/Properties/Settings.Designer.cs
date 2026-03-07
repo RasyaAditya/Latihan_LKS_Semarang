@@ -33,5 +33,16 @@ namespace Latihan_LKS_Semarang.Properties {
                 return ((string)(this["SMKMartConnectionString"]));
             }
         }
+        
+        [global::System.Configuration.ApplicationScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.SpecialSettingAttribute(global::System.Configuration.SpecialSetting.ConnectionString)]
+        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=NB_LENOVO;Initial Catalog=UJI_COBA_LKS;Integrated Security=True;Encry" +
+            "pt=True;TrustServerCertificate=True")]
+        public string UJI_COBA_LKSConnectionString {
+            get {
+                return ((string)(this["UJI_COBA_LKSConnectionString"]));
+            }
+        }
     }
 }

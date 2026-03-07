@@ -1,5 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?><Database Name="SMKMart" Class="DataLKSSemarangDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
-  <Connection Mode="AppSettings" ConnectionString="Data Source=nb_lenovo;Initial Catalog=SMKMart;Integrated Security=True;Trust Server Certificate=True" SettingsObjectName="Latihan_LKS_Semarang.Properties.Settings" SettingsPropertyName="SMKMartConnectionString" Provider="System.Data.SqlClient" />
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="UJI_COBA_LKS" Class="DataLKSSemarangDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=NB_LENOVO;Initial Catalog=UJI_COBA_LKS;Integrated Security=True;Encrypt=True;Trust Server Certificate=True" SettingsObjectName="Latihan_LKS_Semarang.Properties.Settings" SettingsPropertyName="UJI_COBA_LKSConnectionString" Provider="System.Data.SqlClient" />
   <Table Name="dbo.DetailTrx" Member="DetailTrxes">
     <Type Name="DetailTrx">
       <Column Name="DetailTrxId" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />

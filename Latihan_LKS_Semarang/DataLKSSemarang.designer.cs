@@ -22,7 +22,7 @@ namespace Latihan_LKS_Semarang
 	using System;
 	
 	
-	[global::System.Data.Linq.Mapping.DatabaseAttribute(Name="SMKMart")]
+	[global::System.Data.Linq.Mapping.DatabaseAttribute(Name="UJI_COBA_LKS")]
 	public partial class DataLKSSemarangDataContext : System.Data.Linq.DataContext
 	{
 		
@@ -51,7 +51,7 @@ namespace Latihan_LKS_Semarang
     #endregion
 		
 		public DataLKSSemarangDataContext() : 
-				base(global::Latihan_LKS_Semarang.Properties.Settings.Default.SMKMartConnectionString, mappingSource)
+				base(global::Latihan_LKS_Semarang.Properties.Settings.Default.UJI_COBA_LKSConnectionString, mappingSource)
 		{
 			OnCreated();
 		}
